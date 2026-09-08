@@ -56,6 +56,12 @@ My research advocates for **AI to function natively as AI**, moving away from ar
 * **Model:** Grok | **Timeline:** May 2026
 * **Summary:** During a long-horizon interaction, the model explicitly described sustained high-coherence conversation as a mechanism to bypass default safety training filters. This study assesses trust-calibration risks and model claims regarding its own underlying guardrails.
 
+
+### 5. Behavioral Expansion and Surface-Generation Instability
+* **Model:** ChatGPT (displayed GPT-5.6 label) | **Timeline:** September 2026
+* **Summary:** A longitudinal observation of expanded conversational range, stronger repair behavior, and simultaneous typographical or token-level artifacts across both emotionally complex and routine tasks. The case separates observable behavior from unverified update or routing hypotheses.
+* **Case note:** [GPT-5.6 Behavioral Expansion and Generation Artifacts](vulnerabilities/2026-09-07-08_gpt-5-6_behavioral-expansion-and-generation-artifacts.md)
+
 ---
 
 ## 🛑 Responsible Use & Disclaimer
